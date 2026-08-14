@@ -1,0 +1,19 @@
+---
+- name: copy a file 
+  copy:
+    src: file2
+    dest:  /mnt/file2
+    owner: student
+    groups: devops
+    mode: '0666'
+    setype: 'httpd_sys_content_t' 
+
+
+- name: create a file
+  copy:
+    content: welcome to test
+    dest: /mnt/file3
+    owner: student
+    groups: student
+    mode: '0666'
+    setype: 'httpd_sys_content_t'
